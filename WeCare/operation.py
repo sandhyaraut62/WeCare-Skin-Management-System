@@ -4,6 +4,7 @@ from write import generate_invoice
 def load_products(filename):
     return read_products(filename)
 
+
 def display_products(products):
     print("\nAvailable Products:")
     for product in products.values():
