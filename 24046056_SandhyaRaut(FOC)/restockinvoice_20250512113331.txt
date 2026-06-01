@@ -1,0 +1,8 @@
+Restock Invoice
+Name: sandhya
+Date: 2025-05-12 11:33:31.075996
+
+vitamin c (garnier), Quantity: 100, Price per item: Rs. 1000.00
+
+Total Amount (excluding VAT): Rs. 100000.00
+Including VAT (13%): Rs. 113000.00

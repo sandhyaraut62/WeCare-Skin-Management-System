@@ -1,0 +1,9 @@
+Sale Invoice
+Name: Romy Khatri
+Date: 2025-05-12 13:07:10.570003
+
+Cleasing Oil (Anua), Quantity: 2, Price per item: Rs. 1000.00
+Face wash (kleida), Quantity: 5, Price per item: Rs. 1200.00
+
+Total Amount (excluding VAT): Rs. 6800.00
+Including VAT (13%): Rs. 7684.00

@@ -1,0 +1,8 @@
+Sale Invoice
+Name: Santosh Parajuli
+Date: 2025-05-12 13:19:57.119308
+
+Vitamin C Serum (Garnier), Quantity: 13, Price per item: Rs. 2000.00
+
+Total Amount (excluding VAT): Rs. 20000.00
+Including VAT (13%): Rs. 22600.00

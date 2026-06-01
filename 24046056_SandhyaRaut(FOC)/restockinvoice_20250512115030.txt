@@ -1,0 +1,8 @@
+Restock Invoice
+Name: Ajayraj Bhattarai
+Date: 2025-05-12 11:50:30.528915
+
+face mask (clay mask), Quantity: 2, Price per item: Rs. 1000.00
+
+Total Amount (excluding VAT): Rs. 2000.00
+Including VAT (13%): Rs. 2260.00

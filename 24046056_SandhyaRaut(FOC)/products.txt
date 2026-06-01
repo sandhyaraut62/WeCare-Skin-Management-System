@@ -1,0 +1,11 @@
+Vitamin C Serum, Garnier, 187, 1000.0, France
+Skin Cleanser, Cetaphil, 400, 280.0, Switzerland
+Sunscreen, Aqualogica, 187, 700.0, India
+Face wash, kleida, 245, 600.0, USA
+Face mask, Clay Mask, 496, 400.0, Japan
+Toner, Essence, 150, 500.0, Australia
+Moisturizer, Rare Beauty, 300, 1200.0, USA
+Lip Balm, Rhode, 900, 50.0, USA
+Cleasing Oil, Anua, 148, 500.0, Korea
+centella eye cream, Centella, 30, 600.0, Japan
+eye cream, Centella, 150, 600.0, Japan

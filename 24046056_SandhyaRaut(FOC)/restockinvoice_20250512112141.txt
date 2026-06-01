@@ -1,0 +1,8 @@
+Restock Invoice
+Name: kabita
+Date: 2025-05-12 11:21:41.773516
+
+face mask (clay mask), Quantity: 12, Price per item: Rs. 400.00
+
+Total Amount (excluding VAT): Rs. 4800.00
+Including VAT (13%): Rs. 5424.00

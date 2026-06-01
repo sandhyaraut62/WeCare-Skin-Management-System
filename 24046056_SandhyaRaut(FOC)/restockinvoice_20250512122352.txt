@@ -1,0 +1,8 @@
+Restock Invoice
+Name: Ajayraj Bhattarai
+Date: 2025-05-12 12:23:52.518005
+
+centella eye cream (Centella), Quantity: 30, Price per item: Rs. 600.00
+
+Total Amount (excluding VAT): Rs. 18000.00
+Including VAT (13%): Rs. 20340.00

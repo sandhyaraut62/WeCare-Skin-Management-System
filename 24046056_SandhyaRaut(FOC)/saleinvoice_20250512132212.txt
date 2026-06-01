@@ -1,0 +1,8 @@
+Sale Invoice
+Name: denisha
+Date: 2025-05-12 13:22:12.178545
+
+Face mask (Clay Mask), Quantity: 4, Price per item: Rs. 800.00
+
+Total Amount (excluding VAT): Rs. 2400.00
+Including VAT (13%): Rs. 2712.00
